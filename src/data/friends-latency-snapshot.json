@@ -1,419 +1,416 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T08:27:32.891Z",
+  "generatedAt": "2026-12-01T02:17:49.158Z",
   "timezone": "Asia/Shanghai",
-  "slot": "20:17",
+  "slot": "08:17",
   "results": {
     "liuyuyang.net": {
-      "state": "slow",
-      "milliseconds": 1555,
-      "checkedAt": "2026-11-30T08:26:51.189Z",
+      "state": "normal",
+      "milliseconds": 916,
+      "checkedAt": "2026-12-01T02:17:06.054Z",
       "clicks": 1
     },
     "seasir.top": {
       "state": "slow",
-      "milliseconds": 1735,
-      "checkedAt": "2026-11-30T08:26:51.186Z",
+      "milliseconds": 1755,
+      "checkedAt": "2026-12-01T02:17:06.051Z",
       "clicks": 4
     },
     "docs-firefly.cuteleaf.cn": {
       "state": "slow",
-      "milliseconds": 1931,
-      "checkedAt": "2026-11-30T08:26:51.188Z",
+      "milliseconds": 2065,
+      "checkedAt": "2026-12-01T02:17:06.052Z",
       "clicks": 54
     },
     "image.js.cn": {
       "state": "down",
-      "checkedAt": "2026-11-30T08:26:51.190Z",
+      "checkedAt": "2026-12-01T02:17:06.055Z",
       "clicks": 4
-    },
-    "blog.nw177.cn": {
-      "state": "slow",
-      "milliseconds": 2172,
-      "checkedAt": "2026-11-30T08:26:52.922Z",
-      "clicks": 2
     },
     "onedayxyy.cn": {
       "state": "slow",
-      "milliseconds": 3006,
-      "checkedAt": "2026-11-30T08:26:52.744Z",
+      "milliseconds": 2138,
+      "checkedAt": "2026-12-01T02:17:06.970Z",
       "clicks": 14
-    },
-    "astro.cchaoka.cn": {
-      "state": "slow",
-      "milliseconds": 2687,
-      "checkedAt": "2026-11-30T08:26:53.119Z",
-      "clicks": 2
     },
     "nannax.top": {
       "state": "down",
-      "checkedAt": "2026-11-30T08:26:53.350Z",
+      "checkedAt": "2026-12-01T02:17:08.481Z",
       "clicks": 14
     },
     "blog.542000.xyz": {
-      "state": "slow",
-      "milliseconds": 1981,
-      "checkedAt": "2026-11-30T08:26:55.750Z"
+      "state": "fast",
+      "milliseconds": 108,
+      "checkedAt": "2026-12-01T02:17:09.370Z"
     },
-    "blog.casto.top": {
+    "blog.nw177.cn": {
       "state": "slow",
-      "milliseconds": 3916,
-      "checkedAt": "2026-11-30T08:26:55.806Z",
-      "clicks": 7
+      "milliseconds": 2239,
+      "checkedAt": "2026-12-01T02:17:07.806Z",
+      "clicks": 2
+    },
+    "astro.cchaoka.cn": {
+      "state": "slow",
+      "milliseconds": 2278,
+      "checkedAt": "2026-12-01T02:17:08.117Z",
+      "clicks": 2
     },
     "mizuki.mysqil.com": {
       "state": "slow",
-      "milliseconds": 2569,
-      "checkedAt": "2026-11-30T08:26:57.524Z",
+      "milliseconds": 1158,
+      "checkedAt": "2026-12-01T02:17:10.045Z",
       "clicks": 4
+    },
+    "blog.casto.top": {
+      "state": "slow",
+      "milliseconds": 1929,
+      "checkedAt": "2026-12-01T02:17:09.478Z",
+      "clicks": 7
     },
     "docs.mizuki.mysqil.com": {
       "state": "slow",
-      "milliseconds": 3145,
-      "checkedAt": "2026-11-30T08:26:57.731Z",
+      "milliseconds": 2039,
+      "checkedAt": "2026-12-01T02:17:10.395Z",
       "clicks": 3
-    },
-    "yubendan.com": {
-      "state": "down",
-      "checkedAt": "2026-11-30T08:26:55.094Z",
-      "clicks": 7
     },
     "blog.tsh520.cn": {
       "state": "slow",
-      "milliseconds": 3601,
-      "checkedAt": "2026-11-30T08:26:59.722Z",
+      "milliseconds": 1582,
+      "checkedAt": "2026-12-01T02:17:11.203Z",
       "clicks": 6
+    },
+    "blog.520781.xyz": {
+      "state": "slow",
+      "milliseconds": 1509,
+      "checkedAt": "2026-12-01T02:17:11.407Z",
+      "clicks": 1
     },
     "fqzlr.com": {
       "state": "down",
-      "checkedAt": "2026-11-30T08:27:01.094Z"
+      "checkedAt": "2026-12-01T02:17:12.785Z"
     },
     "blog.7003410.xyz": {
-      "state": "slow",
-      "milliseconds": 1498,
-      "checkedAt": "2026-11-30T08:27:03.323Z"
-    },
-    "blog.tianhw.top": {
-      "state": "slow",
-      "milliseconds": 4150,
-      "checkedAt": "2026-11-30T08:27:00.876Z"
-    },
-    "qwq.sigrika.cc": {
-      "state": "fast",
-      "milliseconds": 242,
-      "checkedAt": "2026-11-30T08:27:04.821Z"
+      "state": "normal",
+      "milliseconds": 616,
+      "checkedAt": "2026-12-01T02:17:12.916Z"
     },
     "blog.huhaha.vip": {
-      "state": "slow",
-      "milliseconds": 1310,
-      "checkedAt": "2026-11-30T08:27:03.864Z"
+      "state": "normal",
+      "milliseconds": 807,
+      "checkedAt": "2026-12-01T02:17:13.505Z"
     },
-    "blog.eysnter.cn": {
-      "state": "down",
-      "checkedAt": "2026-11-30T08:27:05.174Z"
+    "qwq.sigrika.cc": {
+      "state": "normal",
+      "milliseconds": 879,
+      "checkedAt": "2026-12-01T02:17:13.533Z"
     },
     "tbmiao.dpdns.org": {
       "state": "fast",
-      "milliseconds": 470,
-      "checkedAt": "2026-11-30T08:27:05.026Z"
+      "milliseconds": 410,
+      "checkedAt": "2026-12-01T02:17:14.312Z"
     },
-    "blog.520781.xyz": {
+    "blog.tianhw.top": {
+      "state": "slow",
+      "milliseconds": 2374,
+      "checkedAt": "2026-12-01T02:17:12.434Z"
+    },
+    "yubendan.com": {
       "state": "down",
-      "checkedAt": "2026-11-30T08:27:00.093Z",
-      "clicks": 1
+      "checkedAt": "2026-12-01T02:17:09.108Z",
+      "clicks": 7
     },
-    "blog.imshimao.com": {
-      "state": "fast",
-      "milliseconds": 206,
-      "checkedAt": "2026-11-30T08:27:06.095Z",
-      "clicks": 1
+    "blog.eysnter.cn": {
+      "state": "down",
+      "checkedAt": "2026-12-01T02:17:14.722Z"
     },
     "blog.xrbk.cn": {
       "state": "slow",
-      "milliseconds": 1263,
-      "checkedAt": "2026-11-30T08:27:05.063Z"
+      "milliseconds": 1365,
+      "checkedAt": "2026-12-01T02:17:14.412Z"
     },
     "ttquk.github.io": {
       "state": "fast",
-      "milliseconds": 135,
-      "checkedAt": "2026-11-30T08:27:06.301Z"
+      "milliseconds": 232,
+      "checkedAt": "2026-12-01T02:17:15.777Z"
+    },
+    "blog.imshimao.com": {
+      "state": "normal",
+      "milliseconds": 868,
+      "checkedAt": "2026-12-01T02:17:15.150Z",
+      "clicks": 1
     },
     "zsso.cn": {
       "state": "slow",
-      "milliseconds": 1331,
-      "checkedAt": "2026-11-30T08:27:05.416Z",
+      "milliseconds": 1230,
+      "checkedAt": "2026-12-01T02:17:14.808Z",
       "clicks": 3
     },
     "blog.huchao.vip": {
-      "state": "normal",
-      "milliseconds": 874,
-      "checkedAt": "2026-11-30T08:27:06.747Z"
-    },
-    "blog.seln.cn": {
       "state": "slow",
-      "milliseconds": 2159,
-      "checkedAt": "2026-11-30T08:27:05.496Z"
-    },
-    "jerry-nis.top": {
-      "state": "slow",
-      "milliseconds": 1400,
-      "checkedAt": "2026-11-30T08:27:06.326Z"
-    },
-    "justpureh2o.cn": {
-      "state": "fast",
-      "milliseconds": 362,
-      "checkedAt": "2026-11-30T08:27:07.655Z"
-    },
-    "sunlight.kejk.cn": {
-      "state": "normal",
-      "milliseconds": 755,
-      "checkedAt": "2026-11-30T08:27:07.726Z"
+      "milliseconds": 1236,
+      "checkedAt": "2026-12-01T02:17:16.038Z"
     },
     "aifiee.cn": {
       "state": "slow",
-      "milliseconds": 2120,
-      "checkedAt": "2026-11-30T08:27:06.436Z",
+      "milliseconds": 1402,
+      "checkedAt": "2026-12-01T02:17:16.018Z",
       "clicks": 1
     },
+    "blog.seln.cn": {
+      "state": "slow",
+      "milliseconds": 2948,
+      "checkedAt": "2026-12-01T02:17:15.107Z"
+    },
+    "jerry-nis.top": {
+      "state": "slow",
+      "milliseconds": 2874,
+      "checkedAt": "2026-12-01T02:17:16.009Z"
+    },
+    "blog.xuwupiaomiao.cn": {
+      "state": "down",
+      "checkedAt": "2026-12-01T02:17:17.274Z",
+      "clicks": 2
+    },
+    "justpureh2o.cn": {
+      "state": "down",
+      "checkedAt": "2026-12-01T02:17:17.420Z"
+    },
+    "sunlight.kejk.cn": {
+      "state": "down",
+      "checkedAt": "2026-12-01T02:17:18.055Z"
+    },
+    "blog.elykia.cn": {
+      "state": "down",
+      "checkedAt": "2026-12-01T02:17:18.883Z",
+      "clicks": 4
+    },
     "naixv.netlify.app": {
-      "state": "normal",
-      "milliseconds": 821,
-      "checkedAt": "2026-11-30T08:27:08.481Z",
+      "state": "down",
+      "checkedAt": "2026-12-01T02:17:23.275Z",
       "clicks": 1
     },
     "qcqx.cn": {
-      "state": "normal",
-      "milliseconds": 838,
-      "checkedAt": "2026-11-30T08:27:08.556Z",
+      "state": "slow",
+      "milliseconds": 5876,
+      "checkedAt": "2026-12-01T02:17:23.421Z",
       "clicks": 2
     },
     "ryu-chan.vercel.app": {
-      "state": "fast",
-      "milliseconds": 200,
-      "checkedAt": "2026-11-30T08:27:09.394Z",
+      "state": "slow",
+      "milliseconds": 4535,
+      "checkedAt": "2026-12-01T02:17:24.884Z",
       "clicks": 7
     },
     "zzyang.top": {
       "state": "slow",
-      "milliseconds": 1230,
-      "checkedAt": "2026-11-30T08:27:09.302Z"
+      "milliseconds": 5902,
+      "checkedAt": "2026-12-01T02:17:24.056Z"
     },
     "nanzhiy.cn": {
       "state": "slow",
-      "milliseconds": 1288,
-      "checkedAt": "2026-11-30T08:27:09.594Z"
+      "milliseconds": 1278,
+      "checkedAt": "2026-12-01T02:17:29.277Z"
     },
-    "blog.elykia.cn": {
-      "state": "slow",
-      "milliseconds": 3248,
-      "checkedAt": "2026-11-30T08:27:08.017Z",
-      "clicks": 4
+    "clannad.top": {
+      "state": "fast",
+      "milliseconds": 481,
+      "checkedAt": "2026-12-01T02:17:30.555Z"
     },
     "bk.zhaozhiqiang.pw": {
       "state": "slow",
-      "milliseconds": 2019,
-      "checkedAt": "2026-11-30T08:27:10.532Z"
+      "milliseconds": 1802,
+      "checkedAt": "2026-12-01T02:17:29.297Z"
     },
     "lonelybing.top": {
       "state": "down",
-      "checkedAt": "2026-11-30T08:27:11.265Z"
-    },
-    "clannad.top": {
-      "state": "normal",
-      "milliseconds": 539,
-      "checkedAt": "2026-11-30T08:27:12.551Z"
+      "checkedAt": "2026-12-01T02:17:29.958Z"
     },
     "wutongyu.site": {
-      "state": "fast",
-      "milliseconds": 140,
-      "checkedAt": "2026-11-30T08:27:13.048Z"
-    },
-    "blog.xuwupiaomiao.cn": {
-      "state": "down",
-      "checkedAt": "2026-11-30T08:27:07.621Z",
-      "clicks": 2
+      "state": "normal",
+      "milliseconds": 643,
+      "checkedAt": "2026-12-01T02:17:31.036Z"
     },
     "luvgaze.com": {
-      "state": "normal",
-      "milliseconds": 923,
-      "checkedAt": "2026-11-30T08:27:13.090Z"
+      "state": "slow",
+      "milliseconds": 1147,
+      "checkedAt": "2026-12-01T02:17:31.099Z"
     },
     "sanshijiu.cn": {
       "state": "slow",
-      "milliseconds": 3400,
-      "checkedAt": "2026-11-30T08:27:10.882Z"
+      "milliseconds": 3182,
+      "checkedAt": "2026-12-01T02:17:29.419Z"
     },
     "white-festa.net": {
       "state": "normal",
-      "milliseconds": 737,
-      "checkedAt": "2026-11-30T08:27:14.282Z"
-    },
-    "eliauk312.top": {
-      "state": "slow",
-      "milliseconds": 1351,
-      "checkedAt": "2026-11-30T08:27:14.013Z"
+      "milliseconds": 932,
+      "checkedAt": "2026-12-01T02:17:32.601Z"
     },
     "blog.ksah.cn": {
       "state": "slow",
-      "milliseconds": 1933,
-      "checkedAt": "2026-11-30T08:27:13.622Z"
+      "milliseconds": 1883,
+      "checkedAt": "2026-12-01T02:17:31.679Z"
+    },
+    "eliauk312.top": {
+      "state": "slow",
+      "milliseconds": 1414,
+      "checkedAt": "2026-12-01T02:17:32.246Z"
+    },
+    "ffaff.fun": {
+      "state": "fast",
+      "milliseconds": 165,
+      "checkedAt": "2026-12-01T02:17:33.562Z"
     },
     "gl.baimu.live": {
       "state": "slow",
-      "milliseconds": 2751,
-      "checkedAt": "2026-11-30T08:27:13.188Z"
-    },
-    "ffaff.fun": {
-      "state": "normal",
-      "milliseconds": 714,
-      "checkedAt": "2026-11-30T08:27:15.364Z"
+      "milliseconds": 2586,
+      "checkedAt": "2026-12-01T02:17:31.571Z"
     },
     "xiaodaidai.site": {
-      "state": "fast",
-      "milliseconds": 487,
-      "checkedAt": "2026-11-30T08:27:15.939Z"
-    },
-    "xixmu.top": {
       "state": "normal",
-      "milliseconds": 937,
-      "checkedAt": "2026-11-30T08:27:15.555Z"
+      "milliseconds": 752,
+      "checkedAt": "2026-12-01T02:17:33.727Z"
+    },
+    "devcoding.me": {
+      "state": "normal",
+      "milliseconds": 722,
+      "checkedAt": "2026-12-01T02:17:34.157Z"
     },
     "monkeyke.com": {
       "state": "slow",
-      "milliseconds": 1562,
-      "checkedAt": "2026-11-30T08:27:15.019Z"
+      "milliseconds": 1606,
+      "checkedAt": "2026-12-01T02:17:33.533Z"
     },
-    "secretblog.my.id": {
-      "state": "normal",
-      "milliseconds": 501,
-      "checkedAt": "2026-11-30T08:27:16.426Z"
-    },
-    "devcoding.me": {
-      "state": "slow",
-      "milliseconds": 1163,
-      "checkedAt": "2026-11-30T08:27:16.078Z"
+    "blog.liushen.fun": {
+      "state": "fast",
+      "milliseconds": 238,
+      "checkedAt": "2026-12-01T02:17:35.139Z"
     },
     "linlog.top": {
       "state": "normal",
-      "milliseconds": 824,
-      "checkedAt": "2026-11-30T08:27:16.492Z"
+      "milliseconds": 519,
+      "checkedAt": "2026-12-01T02:17:34.879Z"
     },
-    "blog.liushen.fun": {
-      "state": "normal",
-      "milliseconds": 814,
-      "checkedAt": "2026-11-30T08:27:16.581Z"
+    "xixmu.top": {
+      "state": "slow",
+      "milliseconds": 2034,
+      "checkedAt": "2026-12-01T02:17:33.660Z"
+    },
+    "secretblog.my.id": {
+      "state": "slow",
+      "milliseconds": 1751,
+      "checkedAt": "2026-12-01T02:17:34.479Z"
     },
     "daily.yybb.us": {
-      "state": "normal",
-      "milliseconds": 659,
-      "checkedAt": "2026-11-30T08:27:17.395Z"
+      "state": "fast",
+      "milliseconds": 159,
+      "checkedAt": "2026-12-01T02:17:36.230Z"
     },
     "detached.online": {
       "state": "fast",
-      "milliseconds": 320,
-      "checkedAt": "2026-11-30T08:27:18.054Z"
+      "milliseconds": 204,
+      "checkedAt": "2026-12-01T02:17:36.389Z"
     },
     "hqxiaozou.top": {
       "state": "slow",
-      "milliseconds": 1748,
-      "checkedAt": "2026-11-30T08:27:17.241Z"
+      "milliseconds": 1374,
+      "checkedAt": "2026-12-01T02:17:35.398Z"
     },
     "homulilly.com": {
-      "state": "normal",
-      "milliseconds": 765,
-      "checkedAt": "2026-11-30T08:27:18.374Z"
-    },
-    "rainzt.cn": {
-      "state": "slow",
-      "milliseconds": 2320,
-      "checkedAt": "2026-11-30T08:27:17.316Z",
-      "clicks": 2
+      "state": "fast",
+      "milliseconds": 480,
+      "checkedAt": "2026-12-01T02:17:36.593Z"
     },
     "dreamcenter.top": {
       "state": "slow",
-      "milliseconds": 1158,
-      "checkedAt": "2026-11-30T08:27:18.989Z"
+      "milliseconds": 1013,
+      "checkedAt": "2026-12-01T02:17:36.772Z"
     },
-    "muyudada.dpdns.org": {
-      "state": "fast",
-      "milliseconds": 133,
-      "checkedAt": "2026-11-30T08:27:20.147Z"
-    },
-    "qingwu.ink": {
-      "state": "normal",
-      "milliseconds": 902,
-      "checkedAt": "2026-11-30T08:27:19.636Z"
+    "rainzt.cn": {
+      "state": "slow",
+      "milliseconds": 2248,
+      "checkedAt": "2026-12-01T02:17:35.694Z",
+      "clicks": 2
     },
     "yrajsh.cn": {
       "state": "slow",
-      "milliseconds": 3658,
-      "checkedAt": "2026-11-30T08:27:16.927Z",
+      "milliseconds": 2734,
+      "checkedAt": "2026-12-01T02:17:35.377Z",
       "clicks": 1
     },
-    "lengxiqwq.com": {
+    "muyudada.dpdns.org": {
+      "state": "fast",
+      "milliseconds": 175,
+      "checkedAt": "2026-12-01T02:17:37.942Z"
+    },
+    "qingwu.ink": {
       "state": "normal",
-      "milliseconds": 587,
-      "checkedAt": "2026-11-30T08:27:20.585Z"
+      "milliseconds": 610,
+      "checkedAt": "2026-12-01T02:17:37.785Z"
     },
     "lygalaxy.cn": {
       "state": "slow",
-      "milliseconds": 2302,
-      "checkedAt": "2026-11-30T08:27:19.139Z"
-    },
-    "upxuu.com": {
-      "state": "normal",
-      "milliseconds": 564,
-      "checkedAt": "2026-11-30T08:27:21.172Z"
+      "milliseconds": 1708,
+      "checkedAt": "2026-12-01T02:17:37.073Z"
     },
     "lanerc.me": {
-      "state": "slow",
-      "milliseconds": 1329,
-      "checkedAt": "2026-11-30T08:27:20.538Z"
+      "state": "normal",
+      "milliseconds": 786,
+      "checkedAt": "2026-12-01T02:17:38.117Z"
+    },
+    "upxuu.com": {
+      "state": "fast",
+      "milliseconds": 426,
+      "checkedAt": "2026-12-01T02:17:38.781Z"
+    },
+    "lengxiqwq.com": {
+      "state": "normal",
+      "milliseconds": 923,
+      "checkedAt": "2026-12-01T02:17:38.395Z"
     },
     "xinghuisama.top": {
       "state": "fast",
-      "milliseconds": 332,
-      "checkedAt": "2026-11-30T08:27:21.736Z"
-    },
-    "qwwp.top": {
-      "state": "normal",
-      "milliseconds": 840,
-      "checkedAt": "2026-11-30T08:27:21.867Z"
+      "milliseconds": 469,
+      "checkedAt": "2026-12-01T02:17:39.207Z"
     },
     "blog.pljzy.top": {
       "state": "slow",
-      "milliseconds": 1455,
-      "checkedAt": "2026-11-30T08:27:21.441Z"
+      "milliseconds": 1106,
+      "checkedAt": "2026-12-01T02:17:38.903Z"
     },
     "blog.strarry.top": {
       "state": "slow",
-      "milliseconds": 2677,
-      "checkedAt": "2026-11-30T08:27:20.280Z"
+      "milliseconds": 2151,
+      "checkedAt": "2026-12-01T02:17:38.111Z"
+    },
+    "qwwp.top": {
+      "state": "slow",
+      "milliseconds": 1333,
+      "checkedAt": "2026-12-01T02:17:39.318Z"
     },
     "blog.ayeez.cn": {
-      "state": "slow",
-      "milliseconds": 1097,
-      "checkedAt": "2026-11-30T08:27:22.707Z"
+      "state": "normal",
+      "milliseconds": 867,
+      "checkedAt": "2026-12-01T02:17:40.009Z"
     },
     "pldduck.com": {
       "state": "fast",
-      "milliseconds": 96,
-      "checkedAt": "2026-11-30T08:27:23.804Z"
-    },
-    "blog.lqay.cn": {
-      "state": "slow",
-      "milliseconds": 2326,
-      "checkedAt": "2026-11-30T08:27:22.068Z"
+      "milliseconds": 289,
+      "checkedAt": "2026-12-01T02:17:40.877Z"
     },
     "blog.yelz.top": {
-      "state": "slow",
-      "milliseconds": 1615,
-      "checkedAt": "2026-11-30T08:27:22.957Z"
+      "state": "normal",
+      "milliseconds": 808,
+      "checkedAt": "2026-12-01T02:17:40.651Z"
     },
     "buged.cn": {
       "state": "slow",
-      "milliseconds": 2067,
-      "checkedAt": "2026-11-30T08:27:22.896Z"
+      "milliseconds": 1200,
+      "checkedAt": "2026-12-01T02:17:40.262Z"
+    },
+    "blog.lqay.cn": {
+      "state": "slow",
+      "milliseconds": 2106,
+      "checkedAt": "2026-12-01T02:17:39.676Z"
     }
   }
 }
